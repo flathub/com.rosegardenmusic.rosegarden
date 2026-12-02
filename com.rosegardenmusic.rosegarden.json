@@ -67,8 +67,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://downloads.sourceforge.net/project/rosegarden/rosegarden/26.06/rosegarden-26.06.tar.xz",
-                    "sha256": "75d9f01c6aa46d1a08c1ac29ee375e4aab1dcdb670fb7230a9e69c09458d3bd9",
+                    "url": "https://downloads.sourceforge.net/project/rosegarden/rosegarden/26.12/rosegarden-26.12.tar.xz",
+                    "sha256": "42f3c53ccd02282ff7ba8a232a00309deaccce402535b1209ed9d34d6e8b02d7",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8939,
